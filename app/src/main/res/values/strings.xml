@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Super Agent Muse</string>
+    <string name="add_account">Tambah Akun</string>
+    <string name="accounts">Akun Muse</string>
+    <string name="account_name">Nama Akun</string>
+    <string name="account_email">Email (Google)</string>
+    <string name="switch_account">Ganti Akun</string>
+    <string name="chat_title">Chat Muse</string>
+    <string name="send_message">Kirim</string>
+    <string name="message_hint">Ketik pesan ke Muse…</string>
+    <string name="no_accounts">Belum ada akun. Tambahkan akun terlebih dahulu.</string>
+    <string name="agent_status">Agen siap membantu</string>
+    <string name="delete_account">Hapus akun ini?</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+</resources>
