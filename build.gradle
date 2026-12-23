@@ -1,0 +1,14 @@
+buildscript {
+    repositories {
+        maven { url = uri("${rootDir}/../tools/local-maven") }
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.2.0'
+    }
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}
